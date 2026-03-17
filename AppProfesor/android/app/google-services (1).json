@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "670524032159",
+    "firebase_url": "https://kahoot-practica-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "kahoot-practica",
+    "storage_bucket": "kahoot-practica.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670524032159:android:947b8632b235cd3b67ceaa",
+        "android_client_info": {
+          "package_name": "com.nil.kahoot.teacher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCNp5gAx3wajA8KOfNM-ln77U_HbkHYR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670524032159:android:cbb7b3d9af01211367ceaa",
+        "android_client_info": {
+          "package_name": "com.nil.kahoot.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCNp5gAx3wajA8KOfNM-ln77U_HbkHYR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
